@@ -18,6 +18,13 @@ opens the view in a floating terminal.
 
 Plugin id: `Maximilian-Maag.docker`.
 
+## Requirements
+
+- Docker Engine with the compose plugin, and a daemon this user can reach
+  (`omarchy docker status` names the exact fix when the socket or the `docker` group
+  is the problem).
+- Hyprland for the keybinding.
+
 ## Install
 
 ```bash
